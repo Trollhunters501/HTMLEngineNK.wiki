@@ -1,0 +1,1 @@
+The tag to add text is <textarea> but it is not used if, for example, you use the p tag, this tag is used for arguments in labels or text that you want to add!
