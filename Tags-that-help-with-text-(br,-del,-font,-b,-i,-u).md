@@ -36,3 +36,8 @@ Also if you put an attr that says random it will add random text like the exampl
 <p><font color="green"><font random>Hellos</font></font></p>
 ```
 # Label b
+Makes text bold
+# Label i
+Italics the text
+# Label u
+Underline the text
