@@ -1,5 +1,5 @@
 This tag returns the Nukkit Server class
 Example:
 ```html
-<server></server>
+<server func json="getName"></server>
 ```
