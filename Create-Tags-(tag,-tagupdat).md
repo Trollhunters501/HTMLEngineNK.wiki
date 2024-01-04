@@ -22,3 +22,10 @@ Types: global, local, const
 <p><include><testmap><map>0</map></include></p>
 <!--or more-->
 ```
+
+And you can also change the result only global and local 
+Example:
+```html
+<!--logic = logic JavaScript -->
+<tagupdat name="testtag" logic="="><textarea>hello mod</textarea></tagupdat>
+```
