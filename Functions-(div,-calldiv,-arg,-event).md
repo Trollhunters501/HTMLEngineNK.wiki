@@ -25,7 +25,7 @@ The functions and event registration is the div tag and to call functions is the
 <!--command:-->
 <div id="exclusiveCommand" command>
   <p>hey</p>
-  <sender func json="sendMessage"><textarea>hey</textarea><args/><map>0</map></sender>
+  <sender func json="sendMessage"><textarea>hey<include><args/><map>0</map></include></textarea></sender>
 </div>
 
 <!--tasks:-->
