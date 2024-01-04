@@ -15,4 +15,9 @@ The functions and event registration is the div tag and to call functions is the
 <div args="arg1, arg2">
 <server func json="getLogger().info"><arg id="arg1"/></server><endline/>
 </div>
+<!--Log a server event example:-->
+<div event="PlayerJoinEvent">
+<!--Label to obtain event information-->
+<event func json="getPlayer().sendMessage"><textarea>hey event</textarea></event>
+</div>
 ```
